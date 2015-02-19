@@ -1,1 +1,0 @@
-<script src="https://embed.github.com/view/geojson/pelias/openstreetmap-polygons/blob/master/test/data/expected_output/philadelphia_pennsylvania.osm.pbf-level-8.geojson></scripts>
