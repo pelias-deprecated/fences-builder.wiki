@@ -14,7 +14,7 @@ So the goal is to make this data accessible and begin using it in our import pip
 | Implement polygon extraction | 3 | 0 | `done` |
 | Make it faster | 2 | 0 | `done` | 
 | Split output into admin_level files | 1 | 0 | `done` | #2
-| Chef-ify extraction process and setup recurring runs (identify list of supported extracts) | 1 | 0 | `in progress` | |
+| Chef-ify extraction process and setup recurring runs (identify list of supported extracts) | 1 | 0 | `done` | |
 | Create simple website for download of extracted data | 3 | 1 | |
 | Normalize the data: find common set of tags and add areas with non-standard/incomplete tags to error output | 2 | 1 |
 | Write blog post | 2 | 1 | |
